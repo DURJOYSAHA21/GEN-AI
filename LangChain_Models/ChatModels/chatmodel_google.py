@@ -4,10 +4,10 @@ from dotenv import load_dotenv
 load_dotenv()
 
 model = ChatGoogleGenerativeAI(
-    model="gemini-2.0-flash",
+    model="gemini-3.8-flash",
     temperature=0.7
 )
 
 result = model.invoke("What is the capital of France?")
 
-print(result.content)
+print(result.text)

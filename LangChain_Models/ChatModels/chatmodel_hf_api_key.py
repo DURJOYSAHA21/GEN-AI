@@ -1,4 +1,4 @@
-from langchain_huggingface import ChatHuggingFace, HuggingFaceEndpoint
+from langchain_huggingface import ChatHuggingFace, HuggingFaceEndpoint #imports the ChatHuggingFace and HuggingFaceEndpoint classes from the langchain_huggingface module. The ChatHuggingFace class is used to create a chat model that can generate responses based on input prompts, while the HuggingFaceEndpoint class is used to connect to a specific Hugging Face model endpoint for text generation tasks.
 from dotenv import load_dotenv
 import os
 

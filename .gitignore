@@ -33,3 +33,6 @@ Thumbs.db
 *.pth
 *.onnx
 *.safetensors
+
+.huggingface/
+huggingface/
