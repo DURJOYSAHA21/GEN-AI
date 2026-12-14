@@ -1,0 +1,24 @@
+{
+    "title": "student_review",
+    "description": "A structured representation of a research paper review.",
+    "type": "object",
+    "properties": {
+        "name": {
+            "type": "string",
+            "description": "The name of the reviewer."
+        },
+        "key_points": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            },
+            "description": "The key points of the research paper."
+        },
+        "summary": {
+            "type": "string",
+            "description": "A brief summary of the research paper."
+        }
+    },
+    "required": ["key_points", "summary"]
+
+}
